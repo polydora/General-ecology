@@ -110,19 +110,19 @@ test_lecture_1 <-
  credits <- merge(credits, test_lecture_4, all.x = TRUE)
 
  # 
- # test_lecture_5 <- read_xlsx("data/Тест по теме Трофические связи (Биоинженеры) (Ответы).xlsx")
- # 
- # 
- # test_lecture_5 <- test_lecture_5 %>%
- #   select(c(2, 3))
- # 
- # 
- # names(test_lecture_5) <- c("Score_lecture_5", "Login")
- # 
- # 
- # credits <- merge(credits, test_lecture_5, all.x = TRUE)
- # 
- # 
+ test_lecture_5 <- read_xlsx("data/Тест по теме Взаимоотношения организмов (Отыеты).xlsx")
+
+
+ test_lecture_5 <- test_lecture_5 %>%
+   select(c(3, 4))
+
+
+ names(test_lecture_5) <- c("Score_lecture_5", "Login")
+
+
+ credits <- merge(credits, test_lecture_5, all.x = TRUE)
+
+
  # 
  # test_lecture_6 <- read_xlsx("data/Тест по теме Конкурентные отношения (Биоинженеры) (Ответы).xlsx")
  # 
@@ -188,7 +188,7 @@ test_lecture_1 <-
 
   credits <- credits %>% filter(Login != "NA")
 
- credits_sum <- 20 + 12 + 10 + 4
+ credits_sum <- 20 + 12 + 10 + 4 + 6
  # 16 + 10 + 10 + 6 + 4 + 10 + 5
  # + 11 +10 + 4 + 6 + 6 + 10 + 7 + 8
  #  19 + 9 + 14 + 10 + 9 +6 + 7 + 8 + 10

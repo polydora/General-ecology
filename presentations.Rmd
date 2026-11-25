@@ -72,17 +72,17 @@ title: Презентации к лекциям
 
 - [Конкурентные отношения](Presentations//Lecture 7 Конкуренция.pdf)
 
-[**Тест по теме "Конкурентные отношения"** дата окончания **25 ноября** (23:59)](https://docs.google.com/forms/d/e/1FAIpQLSd5oFpMQZlcnG2cuSo4GlNr-qAYyNSCRxCtABIfGFiZ_PYEZA/viewform?usp=dialog)
+[**Тест по теме "Конкурентные отношения"** дата окончания **2 декабря** (23:59)](https://docs.google.com/forms/d/e/1FAIpQLSd5oFpMQZlcnG2cuSo4GlNr-qAYyNSCRxCtABIfGFiZ_PYEZA/viewform?usp=dialog)
 
 
 
 ## Лекция 9.Трофические связи
 
-<!-- - [Трофические связи](Presentations//Lecture 8 Трофические связи.pdf) -->
+- [Трофические связи](Presentations//Lecture 8 Трофические связи.pdf)
 
 
 
-<!-- [**Тест по теме "Трофические связи"** дата окончания **27 сентября** (23:59)](https://docs.google.com/forms/d/e/1FAIpQLSfMhDkL9Skp-NSIo7cJ_4yYXQOg2_vUrZetblsgWWkO64Gomg/viewform?usp=header) -->
+[**Тест по теме "Трофические связи"** дата окончания **27 сентября** (23:59)](https://docs.google.com/forms/d/e/1FAIpQLSfMhDkL9Skp-NSIo7cJ_4yYXQOg2_vUrZetblsgWWkO64Gomg/viewform?usp=dialog)
 
 
 <!-- [**Тест по лекциям 1 и 2** дата окончания **13 сентября** (23:59)](https://forms.gle/R3wFo1wphqEoqh2H9) Дедлайн для данного теста **13.09.2025 в 23:59**. Работы, сданные после этого времени, **оцениваться не будут**. -->

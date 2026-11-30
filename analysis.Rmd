@@ -430,7 +430,7 @@ library(googlesheets4)
 
 sem <- read_sheet('https://docs.google.com/spreadsheets/d/1jsA4cUIqSaYIBfBlmVWE_0kFhujq3fJVeaDUm0BfOFk/edit?usp=sharing', col_types = "?")
 
-names(sem)[1:3] <- c("Name", "Login", "Group")
+ names(sem)[1:3] <- c("Name", "Login", "Group")
 
 
 # sem <- read_excel("data/Seminars_2023_biotech.xlsx", na = "NA")

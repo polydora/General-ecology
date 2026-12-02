@@ -106,9 +106,9 @@ title: Презентации к лекциям
 
 ## Лекция 10. Симбиозы
 
-<!-- - [Симбиозы](Presentations//Lecture 9 Симбиозы.pdf) -->
+- [Симбиозы](Presentations//Lecture 9 Симбиозы.pdf)
 
-<!-- [**Тест по теме "Симбиозы"** дата окончания **4 октября** (23:59)](https://docs.google.com/forms/d/e/1FAIpQLSey8J018UdlMYsVC__gS_w1YRld6Y3dhIUaUpVJNss90gIXyw/viewform?usp=preview) -->
+[**Тест по теме "Симбиозы"** дата окончания **9 декабря** (23:59)](https://docs.google.com/forms/d/e/1FAIpQLSey8J018UdlMYsVC__gS_w1YRld6Y3dhIUaUpVJNss90gIXyw/viewform?usp=dialog)
 
 
 <!-- <font color='red'> -->

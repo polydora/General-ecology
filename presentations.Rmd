@@ -114,7 +114,7 @@ title: Презентации к лекциям
 <!-- <font color='red'> -->
 <!-- <font size=8px> -->
 
-<!-- [Контрольная работа №1](https://docs.google.com/forms/d/e/1FAIpQLSeIAQRnihTXHseM90dIld4eN21dvKSxmlDTysG0Qtg8CDdRag/viewform?usp=header) -->
+<!-- [Контрольная работа №2](https://docs.google.com/forms/d/e/1FAIpQLScleAHt8lgpqou5jRdCvZOgNSxwGW8A5Yx3omBeqo_7BMH9Wg/viewform?usp=dialog) -->
 
 <!-- </font> -->
 
@@ -126,17 +126,15 @@ title: Презентации к лекциям
 
 <!-- - [Структура сообщества](Presentations//Lecture 10 Структура сообщества.pdf) -->
 
-<!-- [**Тест по теме "Структура сообщества"** дата окончания **4 октября** (23:59)](https://docs.google.com/forms/d/e/1FAIpQLSex5TSoeZR3milp9n90cI2lRUHhyQ9Y3P-CmMF7hkjudHjb3Q/viewform?usp=header) -->
+[**Тест по теме "Структура сообщества"** дата окончания **16 декабря** (23:59)](https://docs.google.com/forms/d/e/1FAIpQLSex5TSoeZR3milp9n90cI2lRUHhyQ9Y3P-CmMF7hkjudHjb3Q/viewform?usp=dialog)
 
 
 ## Лекция 12. Экосистемы и сукцессии
 
-<!-- - [Экосистемы и сукцессии](Presentations//Lecture 11 Экосистема19.pdf) -->
+- [Экосистемы и сукцессии](Presentations//Lecture 11 Экосистема19.pdf)
 
 
-<!-- ## Лекция 12. -->
-
-<!-- - [Экосистемы хорологические единицы](Presentations//Lecture 13 Экосистемы хорологические единицы.pdf) -->
+- [Экосистемы хорологические единицы](Presentations//Lecture 13 Экосистемы хорологические единицы.pdf)
 
 
 

@@ -124,7 +124,7 @@ title: Презентации к лекциям
 
 ## Лекция 11. Структура сообщества
 
-<!-- - [Структура сообщества](Presentations//Lecture 10 Структура сообщества.pdf) -->
+- [Структура сообщества](Presentations//Lecture 10 Структура сообщества.pdf)
 
 [**Тест по теме "Структура сообщества"** дата окончания **16 декабря** (23:59)](https://docs.google.com/forms/d/e/1FAIpQLSex5TSoeZR3milp9n90cI2lRUHhyQ9Y3P-CmMF7hkjudHjb3Q/viewform?usp=dialog)
 

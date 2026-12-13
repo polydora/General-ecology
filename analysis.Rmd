@@ -150,24 +150,26 @@ test_lecture_1 <-
  #
  #
  #
- #
- # test_lecture_8 <- read_xlsx("data/Тест по теме _Симбиозы_ (Ответы Биологи 2025).xlsx")
- #
- #
- # student_id <- test_lecture_8 %>% select(2, 4)
+
+ test_lecture_8 <- read_xlsx("data/Тест по теме _Симбиозы_ (Ответы).xlsx")
+
+
+ # student_id <- 
+ #   test_lecture_8 %>% 
+ #   select(2, 4)
  # names(student_id) <- c("mail", "Login")
- #
- #
- # test_lecture_8 <- test_lecture_8 %>%
- #   select(c(3, 4))
- #
- #
- # names(test_lecture_8) <- c("Score_lecture_8", "Login")
- #
- #
- # credits <- merge(credits, test_lecture_8, all.x = TRUE)
- #
- #
+
+
+ test_lecture_8 <- test_lecture_8 %>%
+   select(c(3, 4))
+
+
+ names(test_lecture_8) <- c("Score_lecture_8", "Login")
+
+
+ credits <- merge(credits, test_lecture_8, all.x = TRUE)
+
+
  #
  # test_lecture_9 <- read_xlsx("data/Тест по теме _Структура сообществ_  (Ответы Биологи 2025).xlsx")
  #
@@ -188,7 +190,7 @@ test_lecture_1 <-
 
   credits <- credits %>% filter(Login != "NA")
 
- credits_sum <- 20 + 12 + 10 + 4 + 6 + 10 + 6
+ credits_sum <- 20 + 12 + 10 + 4 + 6 + 10 + 6 + 7
  # 16 + 10 + 10 + 6 + 4 + 10 + 5
  # + 11 +10 + 4 + 6 + 6 + 10 + 7 + 8
  #  19 + 9 + 14 + 10 + 9 +6 + 7 + 8 + 10
@@ -387,26 +389,36 @@ cont1_print |>
 Максимальное количество баллов для экзамена: 1.5%
 
 
-<!-- ```{r,  echo=FALSE, message=FALSE, warning=FALSE} -->
+```{r,  echo=FALSE, message=FALSE, warning=FALSE}
 
-<!-- cont2 <- read_excel("data/Контрольная работа №2 (Биоинженеры) (Ответы).xlsx") -->
+cont2 <- read_excel("data/Контрольная работа №2 (Ответы).xlsx")
 
-<!-- cont2 <- cont2 %>% select(3, 4) -->
+cont2 <- cont2 %>% select(3, 4)
 
-<!-- names(cont2) <- c("Score", "Login") -->
+names(cont2) <- c("Score", "Login")
 
-<!-- cont2_print <- merge(class, cont2)  -->
+cont2_print <- merge(class, cont2)
 
-<!--   cont2_print <-  -->
-<!--     cont2_print %>%  -->
-<!--     select(Login, Score) %>%  -->
-<!--     mutate(Exam = round(Score / 13 * 3, 1) ) -->
+  cont2_print <-
+    cont2_print %>%
+    select(Login, Score) %>%
+    mutate(Exam = round(Score / 16 * 1.5, 1) )
 
 
 
-<!--  kable(cont2_print) -->
+ kable(cont2_print)
 
-<!-- ``` -->
+```
+
+Вот частотное распределение результатов. Увы, но мода, по срвнению с предыдущей КР, сместилась в меньшую сторону. Стоит задуматься перед экзаменом. 
+
+```{r}
+cont2_print |> 
+  ggplot(aes(x = Exam)) +
+  geom_histogram(aes(y = after_stat(density)), binwidth = 0.15) +
+  geom_density(color = "blue", linewidth = 1)
+```
+
 
 
 # **Оценки за семинары**
